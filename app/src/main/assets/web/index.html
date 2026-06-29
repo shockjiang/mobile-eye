@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>mobileEye</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header>
+  <span class="brand">mobileEye</span>
+  <input id="pathInput" type="text" spellcheck="false" autocomplete="off">
+  <button id="goBtn">Go</button>
+  <button id="upBtn" title="Parent">↑</button>
+  <button id="refreshBtn" title="Refresh">⟳</button>
+  <label class="upload-btn">
+    Upload
+    <input id="uploadInput" type="file" multiple>
+  </label>
+</header>
+<main>
+  <aside id="list"></aside>
+  <section id="viewer">
+    <div class="hint">Select a file to preview.</div>
+  </section>
+</main>
+<div id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>
